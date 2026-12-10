@@ -1,6 +1,15 @@
-# Arthur Oliveira
+<div align="center">
 
-**Back-end e IA aplicada** · Estudante de Ciência da Computação no Centro Universitário Dom Helder Câmara · Belo Horizonte, MG
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A2B4C,100:E85D44&height=190&section=header&text=Arthur%20Oliveira&fontSize=58&fontColor=FFFFFF&fontAlignY=36&desc=Back-end%20%C2%B7%20IA%20aplicada&descSize=22&descAlignY=58&animation=fadeIn" width="100%" alt="Arthur Oliveira · Back-end · IA aplicada" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=900&color=E85D44&center=true&vCenter=true&width=560&lines=Back-end+e+IA+aplicada;Next.js+%C2%B7+TypeScript+%C2%B7+PostgreSQL+%C2%B7+Java;Criando+o+Lup+IA" alt="Back-end e IA aplicada" />
+
+<img src="https://img.shields.io/badge/Back--end-1A2B4C?style=for-the-badge" alt="Back-end" />
+<img src="https://img.shields.io/badge/IA%20aplicada-E85D44?style=for-the-badge" alt="IA aplicada" />
+<img src="https://img.shields.io/badge/Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o-Dom%20Helder-1A2B4C?style=for-the-badge" alt="Ciência da Computação · Dom Helder" />
+<img src="https://img.shields.io/badge/Belo%20Horizonte-MG-E85D44?style=for-the-badge" alt="Belo Horizonte, MG" />
+
+</div>
 
 Construo produtos web de ponta a ponta: banco de dados, integrações com APIs externas, pagamentos e IA generativa. Busco **estágio, vaga júnior/trainee ou freelance** em Back-end ou Dados/IA.
 
