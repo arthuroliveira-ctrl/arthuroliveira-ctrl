@@ -8,7 +8,7 @@ Construo produtos web de ponta a ponta: banco de dados, integrações com APIs e
 
 ---
 
-## 🔎 Projeto em destaque: Lup IA (código privado)
+## <img src="assets/lupia-simbolo.svg" height="28" alt="Logo do Lup IA" /> Projeto em destaque: Lup IA (código privado)
 
 **SaaS que escreve, publica e acompanha anúncios do Mercado Livre com IA**, feito para o microempreendedor que está começando a vender online.
 
