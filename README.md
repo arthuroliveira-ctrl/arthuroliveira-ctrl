@@ -76,6 +76,7 @@ Construo produtos web de ponta a ponta: banco de dados, integrações com APIs e
 | Projeto | O que é | Stack |
 |---|---|---|
 | [Trocaí](https://github.com/arthuroliveira-ctrl/trocai) | Marketplace para estudantes da faculdade (trabalho de Front-end da faculdade) | HTML · CSS · JS |
+| [Líder Embalagens](https://github.com/arthuroliveira-ctrl/lider-embalagens-) | Site de copos e embalagens personalizadas para uma empresa de BH (projeto real para cliente) | HTML · CSS · JS |
 | [Gerador de Currículo](https://github.com/arthuroliveira-ctrl/projeto-curriculo) | Gera currículo e perfil do LinkedIn a partir de um formulário | HTML · CSS · JS |
 
 ## 📫 Contato
